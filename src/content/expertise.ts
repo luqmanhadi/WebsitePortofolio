@@ -66,14 +66,14 @@ export const expertiseAreas: ExpertiseArea[] = [
   {
     id: "ai-enabled-products",
     index: "05",
-    title: "AI-enabled Products",
+    title: "AI-enabled Product Development",
     summary:
-      "Bringing AI into products deliberately — identifying where it genuinely helps, scoping features around it, and keeping humans in the loop.",
+      "Bringing AI into products and workflows deliberately — AI-assisted work today, agentic concepts for tomorrow, with humans kept in the loop.",
     capabilities: [
       "AI use-case identification",
-      "Feature scoping around AI capabilities",
-      "AI tooling evaluation",
-      "Human-in-the-loop workflow design",
+      "AI-assisted workflows",
+      "Agentic AI concepts",
+      "Human-in-the-loop design",
       "Responsible-use awareness",
     ],
   },

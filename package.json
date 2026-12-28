@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "cv:placeholder": "node scripts/generate-cv-placeholder.cjs"
+    "lint": "eslint"
   },
   "dependencies": {
     "framer-motion": "^15.0.3",

@@ -49,7 +49,7 @@ export function ResumeCta() {
                 </a>
                 <p className="flex items-center gap-2 font-mono text-xs text-subtle">
                   <FileText className="size-3.5" />
-                  Luqman-Hadi-Sudiana-CV.pdf
+                  Luqman_Hadi_Sudiana_CV_2026.pdf
                 </p>
               </div>
             </div>

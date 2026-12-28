@@ -21,22 +21,22 @@ export function About() {
         <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:gap-16">
           <Reveal className="space-y-5 text-base leading-relaxed text-muted md:text-lg">
             <p>
-              I work at the intersection of business and technology — the space where
-              ideas are translated into requirements, requirements into plans, and
-              plans into delivered products. My role is to make that chain as short
-              and as clear as possible.
+              I&rsquo;m a product and technology professional with 3–4 years of
+              experience across enterprise technology, banking, SaaS, and digital
+              platforms — working in the space where ideas become requirements,
+              requirements become plans, and plans become delivered products.
             </p>
             <p>
-              My work spans product management, IT project delivery, business and
-              system analysis, and IT business partnering. Across all of it, the
-              through-line is the same: understand the problem precisely, scope it
-              honestly, and coordinate delivery that holds up after launch — not just
-              on the demo day.
+              My work spans product management, IT project coordination, business
+              and system analysis, and IT business partnering. The through-line is
+              the same everywhere: translate business needs into structured
+              requirements, keep timelines and dependencies honest, and support
+              integration and delivery that holds up after launch.
             </p>
             <p>
-              Lately, a growing part of my focus is AI-enabled products: finding the
-              use cases where AI genuinely helps, scoping features around what it can
-              reliably do, and keeping humans in the loop where it matters.
+              Lately, a growing part of my focus is AI-assisted workflows — using AI
+              for research, analysis, and documentation, and exploring agentic AI
+              concepts for multi-step task orchestration.
             </p>
           </Reveal>
 
@@ -60,7 +60,15 @@ export function About() {
               <dl className="grid gap-2.5 text-sm">
                 <div className="flex justify-between gap-4">
                   <dt className="text-subtle">Role</dt>
-                  <dd className="text-right font-medium text-fg">{site.role}</dd>
+                  <dd className="text-right font-medium text-fg">
+                    Product & Project Management
+                  </dd>
+                </div>
+                <div className="flex justify-between gap-4">
+                  <dt className="text-subtle">Industries</dt>
+                  <dd className="text-right font-medium text-fg">
+                    Enterprise · Banking · SaaS
+                  </dd>
                 </div>
                 <div className="flex justify-between gap-4">
                   <dt className="text-subtle">Based in</dt>

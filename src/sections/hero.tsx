@@ -7,7 +7,7 @@ const focusChips = [
   "Product Management",
   "Project Delivery",
   "Business & System Analysis",
-  "AI-enabled Products",
+  "AI-assisted Workflows",
 ];
 
 export function Hero() {
@@ -39,9 +39,10 @@ export function Hero() {
 
             <Reveal delay={0.16}>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-muted md:text-lg">
-                I&rsquo;m a product &amp; project management professional. I turn business
-                problems into well-scoped digital products — and keep delivery honest,
-                from first discovery session to release.
+                I&rsquo;m Luqman Hadi Sudiana — a product &amp; project management
+                professional with 3–4 years across enterprise technology, banking,
+                SaaS, and digital platforms. I turn business needs into structured
+                requirements and coordinated delivery.
               </p>
             </Reveal>
 

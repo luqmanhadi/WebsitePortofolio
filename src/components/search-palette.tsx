@@ -76,8 +76,10 @@ const TYPE_STYLES: Record<SearchItem["type"], string> = {
   Section: "text-accent border-accent/40",
   Expertise: "text-accent border-accent/40",
   Experience: "text-accent border-accent/40",
+  Engagement: "text-accent border-accent/40",
   Product: "text-accent border-accent/40",
   Project: "text-accent-2 border-accent-2/40",
+  Credential: "text-accent-2 border-accent-2/40",
   Note: "text-accent-2 border-accent-2/40",
   Action: "text-muted border-line-strong",
 };

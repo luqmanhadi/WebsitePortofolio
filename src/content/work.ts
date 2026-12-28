@@ -1,8 +1,8 @@
 // -----------------------------------------------------------------------------
-// PLACEHOLDER CONTENT — SKILL.md was not found in the repository. Entries below
-// describe work only at a deliberately generic level: no client names, metrics,
-// outcomes, or implementation details are claimed. Replace (or remove) these
-// with real case studies from SKILL.md before going live.
+// Selected work — products and projects sourced from
+// Luqman_Hadi_Sudiana_CV_2026.pdf. Case studies describe only scope and
+// responsibilities documented in the CV; no metrics or outcomes are claimed.
+// Client-confidential items are summarized at a deliberately high level.
 // -----------------------------------------------------------------------------
 
 export type WorkKind = "product" | "project";
@@ -17,7 +17,7 @@ export interface WorkItem {
   focus: string[];
   overview: string[];
   highlights: string[];
-  confidential: boolean;
+  confidential?: boolean;
 }
 
 export const workKindLabels: Record<WorkKind, string> = {
@@ -26,108 +26,260 @@ export const workKindLabels: Record<WorkKind, string> = {
 };
 
 export const workItems: WorkItem[] = [
+  // ── Products ────────────────────────────────────────────────────────────
   {
-    slug: "b2b-digital-platform",
+    slug: "omnichannel-chat-ticketing",
     kind: "product",
-    title: "B2B Digital Platform",
+    title: "Omnichannel Chat Ticketing",
     summary:
-      "Product management for a digital platform serving business customers — from problem framing to prioritised, incremental delivery.",
-    role: "Product Management",
-    context: "Client engagement — details confidential",
-    focus: ["Discovery", "Roadmapping", "Stakeholder alignment", "Delivery"],
+      "SaaS omnichannel ticketing product — system analysis, structured requirements, and delivery coordination across Agile squads.",
+    role: "Business Analyst & Project Manager",
+    context: "OrderFaz — SaaS portfolio",
+    focus: ["System analysis", "PRD · BRD · TRD", "Agile squads"],
     overview: [
-      "A product engagement summarised at a deliberately high level to respect client confidentiality. Specific scope, client, and timeline details are shared on request.",
-      "My remit covered the product management loop: discovery sessions with business stakeholders to frame the problem, shaping and prioritising the roadmap, and supporting delivery teams through successive releases.",
+      "One of three SaaS offerings at OrderFaz where I ran system analysis: an omnichannel chat-ticketing product that consolidates customer conversations into manageable tickets.",
+      "My contribution covered the analysis and coordination layer — translating the product concept into PRDs, BRDs, TRDs, ERDs, and system flows, and keeping four Agile squads aligned as the product evolved.",
     ],
     highlights: [
-      "Discovery with business stakeholders to frame problems and agree success criteria",
-      "Roadmap and backlog ownership, with prioritisation tied to business value",
-      "Coordination across design, engineering, and business units through release cycles",
-      "Release communication and expectation management with stakeholders",
+      "System analysis and end-to-end system flows for the ticketing product",
+      "PRD, BRD, TRD, and ERD preparation",
+      "Coordination across four Agile squads during delivery",
+      "Supported development of AI-enabled chat-ticketing capabilities",
     ],
-    confidential: true,
   },
   {
-    slug: "internal-product-suite",
+    slug: "ai-based-mis",
     kind: "product",
-    title: "Internal Product Suite",
+    title: "AI-Based MIS",
     summary:
-      "Product ownership for a suite of internal tools — simplifying team workflows and building feedback loops that kept the suite useful.",
-    role: "Product Ownership",
-    context: "Internal product work — details confidential",
-    focus: ["Requirement definition", "Workflow design", "Adoption", "Iteration"],
+      "AI-enabled management information system and decision-support product — scoped and analyzed at the requirements level.",
+    role: "Business Analyst & Project Manager",
+    context: "OrderFaz — SaaS portfolio",
+    focus: ["Requirements", "System analysis", "Decision support"],
     overview: [
-      "Ownership of internal-facing products described generically to respect confidentiality. A detailed walkthrough is available on request.",
-      "The work centred on understanding how operational teams actually work, removing friction from their core workflows, and establishing feedback loops so each release landed closer to what the teams needed.",
+      "An AI-enabled management information system within OrderFaz's SaaS portfolio, providing decision support for business operations.",
+      "I scoped the product at the requirements level — defining what the system needed to present, where AI-assisted analysis would support decisions, and how the information flows connected to the rest of the portfolio. The AI engineering itself sat with the development teams; my role was making the requirements precise enough to build against.",
     ],
     highlights: [
-      "Stakeholder interviews with internal teams to map real workflows",
-      "Requirement definition and prioritisation for incremental improvements",
-      "Coordination with engineering on scope and rollout sequencing",
-      "Adoption support and structured feedback loops after each release",
+      "Requirements definition for an AI-enabled decision-support system",
+      "System analysis and information-flow mapping",
+      "Alignment between business expectations and technical delivery",
     ],
-    confidential: true,
   },
   {
-    slug: "it-delivery-program",
-    kind: "project",
-    title: "IT Delivery Program",
+    slug: "courier-aggregator-platform",
+    kind: "product",
+    title: "Courier Aggregator Platform",
     summary:
-      "End-to-end project management for an IT delivery program — planning, dependencies, and coordination across teams and vendors.",
-    role: "IT Project Management",
-    context: "Client engagement — details confidential",
-    focus: ["Planning", "Risk management", "Vendor coordination", "Reporting"],
+      "Platform aggregating courier partners — API integration coordination for real-time shipment tracking.",
+    role: "Business Analyst & Project Manager",
+    context: "OrderFaz — SaaS portfolio",
+    focus: ["API integration", "Coordination", "System flows"],
     overview: [
-      "A delivery program summarised at a high level to respect confidentiality. Specifics are shared on request.",
-      "I owned the delivery mechanics: planning and milestone tracking, surfacing risks and dependencies before they landed, coordinating vendors and internal teams, and keeping stakeholders informed with honest status reporting.",
+      "The third SaaS offering in OrderFaz's portfolio: a platform that aggregates multiple courier partners behind one integration surface for shippers.",
+      "I coordinated courier-partner API integrations to support real-time shipment tracking — translating each partner's technical documentation into integration requirements and keeping development and partners moving in step.",
     ],
     highlights: [
-      "Planning and milestone tracking across parallel workstreams",
-      "Risk and dependency management with early escalation paths",
-      "Coordination between vendors, internal teams, and business stakeholders",
-      "Structured status reporting and steering-level communication",
+      "Coordination of courier-partner API integrations",
+      "Requirements for real-time shipment tracking",
+      "Integration requirement documentation across partners",
     ],
-    confidential: true,
   },
   {
-    slug: "system-integration-project",
-    kind: "project",
-    title: "System Integration Project",
+    slug: "academic-information-system",
+    kind: "product",
+    title: "Academic Information System",
     summary:
-      "Connecting business systems end-to-end — interface scoping, dependency mapping, and coordinated testing through go-live.",
-    role: "Project Management · Business Analysis",
-    context: "Client engagement — details confidential",
-    focus: ["Interface scoping", "Dependency mapping", "UAT", "Go-live"],
+      "Modular, SaaS-based academic information system — taken from concept through implementation as Product Owner / Business Analyst.",
+    role: "Product Owner / Business Analyst",
+    context: "Suteki Technology",
+    focus: ["Product scope", "UX validation", "ERD"],
     overview: [
-      "An integration project described at a summary level to respect confidentiality. Details available on request.",
-      "The engagement bridged business and technical teams: scoping interfaces and data flows at a requirement level, mapping dependencies between systems, and coordinating acceptance testing up to go-live readiness.",
+      "A modular, SaaS-based Academic Information System delivered from concept through implementation for education-sector clients.",
+      "As Product Owner / Business Analyst I managed product scope, business requirements, user research, and UX validation — and developed the system-level ERD and information architecture that kept product and UX implementation consistent across modules.",
     ],
     highlights: [
-      "Interface and data-flow requirement scoping with technical teams",
-      "Cross-system dependency mapping and sequencing",
-      "UAT planning and coordination with business users",
-      "Go-live readiness checks and rollout support",
+      "Product scope and business requirements management",
+      "User research and UX validation",
+      "System-level ERD and information architecture",
+      "Coordination across business, engineering, and design stakeholders",
+      "Roadmaps and milestone-based delivery plans",
     ],
-    confidential: true,
   },
   {
-    slug: "digital-transformation-initiative",
-    kind: "project",
-    title: "Digital Transformation Initiative",
+    slug: "internal-performance-dashboard",
+    kind: "product",
+    title: "Internal Performance Dashboard",
     summary:
-      "Supporting the move from manual processes to digital workflows — process mapping, requirements, and rollout support.",
-    role: "Business Analysis · Project Coordination",
-    context: "Client engagement — details confidential",
-    focus: ["Process mapping", "Requirements", "Rollout", "Adoption"],
+      "Internal admin dashboard giving departments visibility into performance — from requirements definition through implementation support.",
+    role: "Product Owner / Business Analyst",
+    context: "Suteki Technology",
+    focus: ["Requirements", "Internal tools"],
     overview: [
-      "A transformation initiative summarised generically to respect confidentiality. Specifics available on request.",
-      "I mapped existing manual processes, defined requirements for their digital replacements, and supported the rollout — including coordination and training support for the teams adopting the new workflows.",
+      "An internal admin dashboard built to give management visibility into performance across departments.",
+      "I defined the requirements for the dashboard — what each department needed to see, how performance data should be organized, and what the information architecture required to keep the views meaningful rather than noisy.",
     ],
     highlights: [
-      "As-is / to-be process mapping with the business teams involved",
-      "Requirement documentation for the replacement digital workflows",
-      "Rollout sequencing and adoption support",
-      "Post-rollout feedback collection and follow-up scoping",
+      "Requirements definition for cross-department performance visibility",
+      "Information architecture for internal reporting views",
+    ],
+  },
+  {
+    slug: "lincah-id",
+    kind: "product",
+    title: "Lincah.id",
+    summary:
+      "Shipping & logistics aggregator — requirements documentation, data connectivity research, and shipping-status standardization.",
+    role: "Project Manager (Freelance)",
+    context: "Freelance engagement — shared company workstream",
+    focus: ["Requirements", "Data connectivity", "Standardization"],
+    overview: [
+      "Lincah.id is a shipping and logistics aggregator that connects businesses with multiple logistics providers through one platform.",
+      "As freelance Project Manager I prepared the product and requirements documentation, researched logistics and shipping data connectivity, and worked with development teams on shipping-status parameter standardization and system integration.",
+    ],
+    highlights: [
+      "Product and requirements documentation",
+      "Logistics and shipping data connectivity research",
+      "Shipping-status parameter standardization",
+      "Coordination with development teams on system integration",
+    ],
+  },
+  {
+    slug: "melangkah",
+    kind: "product",
+    title: "Melangkah",
+    summary:
+      "Digital advertising management platform — requirements for Meta Business Manager API integration, payments, creatives, and campaign workflows.",
+    role: "Project Manager (Freelance)",
+    context: "Freelance engagement — shared company workstream",
+    focus: ["Meta API requirements", "Payment workflows", "Campaign management"],
+    overview: [
+      "Melangkah is a digital advertising management platform that lets teams run and manage campaigns through one product.",
+      "As freelance Project Manager I managed the product requirements: workflows involving Meta Business Manager API integration, advertising payment and top-up flows, creative asset submission, and campaign management through the platform.",
+    ],
+    highlights: [
+      "Product requirements management",
+      "Meta Business Manager API integration requirements",
+      "Advertising payment and top-up workflows",
+      "Creative asset submission workflows",
+      "Campaign management through the platform",
+    ],
+  },
+  {
+    slug: "amplop-duit",
+    kind: "product",
+    title: "Amplop Duit",
+    summary:
+      "Digital product developed end-to-end — design systems, user research, usability testing, and gamification.",
+    role: "Product Development (Project-based)",
+    context: "Project-based engagement",
+    focus: ["Design systems", "UX research", "Gamification"],
+    overview: [
+      "Amplop Duit is a digital product I supported end-to-end on a project basis, from design foundations to validated user experience.",
+      "My contribution covered building out the design system, running user research and usability testing, and driving gamification initiatives to support engagement.",
+    ],
+    highlights: [
+      "End-to-end product development support",
+      "Design system development",
+      "User research and usability testing",
+      "Gamification initiatives",
+    ],
+  },
+  {
+    slug: "cakra-generic-feature",
+    kind: "product",
+    title: "CAKRA Generic Feature",
+    summary:
+      "License-management capability covering the license lifecycle and integration needs across internal products.",
+    role: "Product & Project Management",
+    context: "Tritonik",
+    focus: ["License lifecycle", "Integration", "Internal products"],
+    overview: [
+      "CAKRA Generic Feature is a license-management capability at Tritonik — a shared foundation covering license lifecycle and the integration needs of internal products.",
+      "I support the capability's definition and coordination, including how it serves internal products such as NawaRecon and Sentri.",
+    ],
+    highlights: [
+      "License lifecycle requirement definition",
+      "Integration needs across internal products (including NawaRecon and Sentri)",
+      "Cross-product coordination for a reusable capability",
+    ],
+  },
+
+  // ── Projects ────────────────────────────────────────────────────────────
+  {
+    slug: "telkomsel-data-warehouse-modernization",
+    kind: "project",
+    title: "Telkomsel Data Warehouse Modernization",
+    summary:
+      "Enterprise data-platform modernization project — workstream tracking, scope coordination, and SIT/UAT-related activities.",
+    role: "Product & Project Management",
+    context: "Tritonik — enterprise data platform",
+    focus: ["Workstream tracking", "Dependencies", "SIT/UAT"],
+    overview: [
+      "A data warehouse modernization project delivered for Telkomsel, spanning multiple coordinated workstreams on an enterprise data platform.",
+      "I coordinate the project side: workstream tracking, scope coordination, dependency follow-up, and stakeholder alignment — including SIT/UAT-related activities across the teams involved.",
+    ],
+    highlights: [
+      "Workstream tracking across the modernization program",
+      "Scope coordination and dependency follow-up",
+      "Stakeholder alignment across teams",
+      "SIT/UAT-related activity coordination",
+    ],
+  },
+  {
+    slug: "banking-integration-initiatives",
+    kind: "project",
+    title: "Banking Integration Initiatives",
+    summary:
+      "Business–IT alignment for core banking integration and CRM optimization at Bank Syariah Indonesia.",
+    role: "IT Business Partner",
+    context: "PT Bank Syariah Indonesia Tbk.",
+    focus: ["Core banking", "CRM", "Enterprise architecture"],
+    overview: [
+      "A set of integration and optimization initiatives at Bank Syariah Indonesia, supported through the IT Business Partner role.",
+      "My contribution spanned Safe Deposit Box integration with core banking, CRM OASE optimization, and PSLA-related pre-populated data and ESKPR auto-generation — with requirements validation and technical coordination aligned to enterprise architecture guidance.",
+    ],
+    highlights: [
+      "Safe Deposit Box integration with core banking",
+      "CRM OASE optimization support",
+      "PSLA pre-populated data and ESKPR auto-generation",
+      "Requirements validation and technical coordination across teams",
+    ],
+  },
+  {
+    slug: "standard-user-management-repository",
+    kind: "project",
+    title: "Standard User Management Repository",
+    summary:
+      "MVP definition of a reusable user-management library foundation for standardized capabilities across projects.",
+    role: "Product & Project Management",
+    context: "Tritonik — internal MVP",
+    focus: ["MVP definition", "Standardization", "Reusable library"],
+    overview: [
+      "An internal MVP at Tritonik: a reusable library foundation meant to standardize user-management capabilities across projects.",
+      "I contributed to the definition of the MVP — scoping what a shared user-management foundation needed to cover so project teams could adopt it instead of rebuilding the same capability.",
+    ],
+    highlights: [
+      "MVP scope definition for a reusable user-management foundation",
+      "Standardization direction across projects",
+    ],
+  },
+  {
+    slug: "data-mediation",
+    kind: "project",
+    title: "Data Mediation",
+    summary:
+      "Data mediation project — deliberately summarized at a high level due to confidentiality.",
+    role: "Product & Project Management",
+    context: "Tritonik — confidential",
+    focus: ["Coordination", "Confidential scope"],
+    overview: [
+      "This project is intentionally kept at a high level in public materials due to confidentiality.",
+      "I support the project's coordination and delivery activities. Specific scope, architecture, and timeline details are available in a conversation under appropriate disclosure.",
+    ],
+    highlights: [
+      "Project coordination and delivery support",
+      "Details shared on request under appropriate disclosure",
     ],
     confidential: true,
   },

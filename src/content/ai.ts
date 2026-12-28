@@ -1,6 +1,6 @@
-// AI & Technology section content — framed at the product/management level per
-// the brief ("do not misrepresent the role as a software engineer or AI
-// researcher"). Tools listed are common, editable defaults; adjust freely.
+// AI & Technology section content — framed at the product/management level,
+// grounded in the CV (AI-assisted workflows, agentic AI concepts, SQL, Figma,
+// UX research). Tools and methods listed come from the CV.
 
 export const aiPractices = [
   {
@@ -9,14 +9,14 @@ export const aiPractices = [
       "Spotting where AI genuinely improves a workflow — and where it doesn't. The first filter is always the business problem, never the technology.",
   },
   {
-    title: "Feature scoping with AI",
+    title: "AI-assisted workflows",
     description:
-      "Shaping features around what AI systems can reliably do today, with clear boundaries between automation and human judgement.",
+      "Using AI tools for research, analysis, documentation, and workflow execution — accelerating the analytical work without outsourcing the judgement.",
   },
   {
-    title: "Tooling evaluation",
+    title: "Agentic AI concepts",
     description:
-      "Assessing AI tools and assistants for real team workflows — quality, cost, and fit — before they become part of how the team works.",
+      "Exploring agentic AI for multi-step task orchestration — understanding what autonomous workflows can take over, and where human checkpoints belong.",
   },
   {
     title: "Human-in-the-loop design",
@@ -34,26 +34,26 @@ export const systemsPractices = [
   {
     title: "System analysis & integration",
     description:
-      "Mapping workflows, data flows, and integration points between systems at a requirement level, so engineering teams build against a clear picture.",
+      "Mapping workflows, data flows, and integration points between systems at a requirement level — from courier APIs to core banking.",
   },
   {
-    title: "Digital transformation",
+    title: "Delivery coordination",
     description:
-      "Moving manual, scattered processes into coherent digital workflows — with adoption treated as part of delivery, not an afterthought.",
+      "Tracking timelines, milestones, dependencies, and issues across squads and vendors — keeping SIT/UAT activities on a straight line to release.",
   },
 ];
 
 export const toolGroups = [
   {
-    label: "Product & delivery",
-    tools: ["Jira", "Confluence", "Notion", "Trello", "Miro"],
+    label: "Methods & documents",
+    tools: ["Agile / Scrum", "SDLC", "PRD · BRD · TRD · ERD", "SIT / UAT / ORT"],
   },
   {
-    label: "Design & docs",
-    tools: ["Figma", "Google Workspace", "Microsoft 365", "Diagrams"],
+    label: "Technology",
+    tools: ["API integration coordination", "SQL fundamentals", "Figma", "UX research"],
   },
   {
-    label: "AI tooling",
-    tools: ["ChatGPT", "Claude", "Gemini", "AI-assisted workflows"],
+    label: "AI workflows",
+    tools: ["AI-assisted workflows", "Agentic AI concepts"],
   },
 ];

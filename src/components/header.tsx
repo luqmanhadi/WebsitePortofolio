@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { Download, Menu, Search, X } from "lucide-react";
 import { navSections, site } from "@/content/site";
@@ -64,8 +65,14 @@ export function Header() {
           className="group flex items-center gap-2.5 font-display text-sm font-semibold tracking-tight text-fg"
           onClick={() => setMenuOpen(false)}
         >
-          <span className="grid size-8 place-items-center rounded-xl bg-gradient-to-br from-accent to-accent-2 font-mono text-xs font-bold text-[#04121c]">
-            {site.initials}
+          <span className="relative size-8 shrink-0 overflow-hidden rounded-full border border-line bg-elev">
+            <Image
+              src={site.avatar}
+              alt=""
+              fill
+              sizes="32px"
+              className="object-cover"
+            />
           </span>
           <span className="hidden sm:block">
             {site.shortName}

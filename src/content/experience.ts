@@ -1,15 +1,13 @@
 // -----------------------------------------------------------------------------
-// PLACEHOLDER CONTENT — the SKILL.md source of truth was not found in the
-// repository, so entries below describe experience only at the level given in
-// the project brief (professional + freelance, product/project/BA/SA roles).
-// Replace with real roles, companies, and dates from SKILL.md.
+// Experience data — sourced from Luqman_Hadi_Sudiana_CV_2026.pdf.
+// Professional (employment) roles and additional freelance / project-based
+// engagements are kept separate by design.
 // -----------------------------------------------------------------------------
 
 export interface ExperienceEntry {
   role: string;
   org: string;
   period: string;
-  kind: "professional" | "freelance";
   current?: boolean;
   summary: string;
   tags: string[];
@@ -18,21 +16,156 @@ export interface ExperienceEntry {
 export const experience: ExperienceEntry[] = [
   {
     role: "Product & Project Management",
-    org: "Professional experience",
-    period: "Details in CV",
-    kind: "professional",
+    org: "Tritonik",
+    period: "Mar 2026 – Present",
     current: true,
     summary:
-      "Full-time roles across product management and IT project delivery — owning roadmaps, coordinating delivery teams, and translating business needs into shipped digital products.",
-    tags: ["Product", "Delivery", "Business analysis"],
+      "Coordinating product and project workstreams across license management, data mediation, and enterprise data-platform initiatives — tracking timelines, dependencies, issues, and stakeholder follow-ups.",
+    tags: ["License management", "Data platform", "SIT/UAT", "AI-assisted workflows"],
   },
   {
-    role: "Product & Project Consultant",
-    org: "Freelance & independent engagements",
-    period: "Details in CV",
-    kind: "freelance",
+    role: "Product Owner / Business Analyst",
+    org: "Suteki Technology",
+    period: "Sep–Nov 2025 (Freelance) · Jan–Mar 2026 (Full-time)",
     summary:
-      "Independent engagements helping teams and businesses scope, plan, and deliver digital products — from requirement definition to delivery coordination.",
-    tags: ["Consulting", "Scoping", "Delivery coordination"],
+      "Owned product scope, business requirements, user research, and UX validation for digital product initiatives — including a modular, SaaS-based Academic Information System delivered from concept through implementation.",
+    tags: ["Product ownership", "SaaS", "ERD & information architecture"],
+  },
+  {
+    role: "IT Business Partner",
+    org: "PT Bank Syariah Indonesia Tbk.",
+    period: "Apr – Nov 2025",
+    summary:
+      "Supported business–IT alignment through demand analysis, requirements documentation, and stakeholder coordination — contributing to Safe Deposit Box integration with core banking and CRM OASE optimization.",
+    tags: ["IT business partnering", "Core banking", "Requirements"],
+  },
+  {
+    role: "Business Analyst & Project Manager",
+    org: "OrderFaz",
+    period: "May 2024 – May 2025",
+    summary:
+      "Conducted system analysis across three SaaS offerings, coordinated four Agile squads, and prepared PRDs, BRDs, TRDs, ERDs, and system flows — including AI-enabled decision support and courier-partner API integrations.",
+    tags: ["Business analysis", "Agile squads", "PRD · BRD · TRD · ERD"],
+  },
+];
+
+// -----------------------------------------------------------------------------
+// Additional experience — freelance, project-based, and additional professional
+// engagements. Not full-time employment; presented separately on purpose.
+// -----------------------------------------------------------------------------
+
+export type EngagementType = "Freelance" | "Project-based" | "Additional Role";
+
+export interface EngagementProduct {
+  name: string;
+  descriptor: string;
+  points: string[];
+}
+
+export interface AdditionalEngagement {
+  org: string;
+  role: string;
+  period: string;
+  type: EngagementType;
+  note?: string;
+  summary: string;
+  points?: string[];
+  /** Product workstreams nested under a single company engagement. */
+  products?: EngagementProduct[];
+  keywords: string;
+}
+
+export const additionalExperience: AdditionalEngagement[] = [
+  {
+    org: "Lincah.id & Melangkah",
+    role: "Project Manager (Freelance)",
+    period: "Sep 2024 – Mar 2025",
+    type: "Freelance",
+    note: "Two product workstreams under one company engagement",
+    summary:
+      "Ran product and project management for two products owned by the same company — a shipping & logistics aggregator and a digital advertising management platform.",
+    products: [
+      {
+        name: "Lincah.id",
+        descriptor: "Shipping & Logistics Aggregator",
+        points: [
+          "Product and requirements documentation",
+          "Logistics and shipping data connectivity research",
+          "Shipping-status parameter standardization",
+          "Coordination with development teams on system integration",
+        ],
+      },
+      {
+        name: "Melangkah",
+        descriptor: "Digital Advertising Management Platform",
+        points: [
+          "Product requirements management",
+          "Meta Business Manager API integration requirements",
+          "Advertising payment and top-up workflows",
+          "Creative asset submission and campaign management workflows",
+        ],
+      },
+    ],
+    keywords:
+      "lincah melangkah shipping logistics aggregator advertising meta business manager api freelance project manager",
+  },
+  {
+    org: "OLUTE.CO",
+    role: "Business Analyst & Tech Strategy",
+    period: "Dec 2022 – Jun 2025",
+    type: "Additional Role",
+    summary:
+      "Helped shape the technical direction of the business through roadmap and architecture guidance.",
+    points: [
+      "Technical roadmap recommendations",
+      "System architecture direction",
+      "Business and engineering alignment",
+    ],
+    keywords: "olute tech strategy roadmap architecture business analyst",
+  },
+  {
+    org: "Amplop Duit",
+    role: "Product Development (Project-based)",
+    period: "Dec 2022 – Jan 2024",
+    type: "Project-based",
+    summary:
+      "Supported product development end-to-end, from design foundations to validated UX.",
+    points: [
+      "End-to-end product development support",
+      "Design systems",
+      "User research and usability testing",
+      "Gamification initiatives",
+    ],
+    keywords: "amplop duit product development design system ux research usability gamification",
+  },
+  {
+    org: "PT Gunung Elang Indah",
+    role: "Project Manager (Project-based)",
+    period: "Jan 2022 – Jan 2023",
+    type: "Project-based",
+    summary:
+      "Managed software project delivery with structured planning and risk awareness.",
+    points: [
+      "SDLC and Agile project management",
+      "Project planning and resource coordination",
+      "Timeline tracking and risk analysis",
+    ],
+    keywords: "gunung elang indah sdlc agile project planning resource coordination risk analysis",
+  },
+  {
+    org: "PT Gading Pradipta Utama",
+    role: "Business Development & Analyst",
+    period: "Feb 2022 – Dec 2023",
+    type: "Additional Role",
+    summary:
+      "Bridged business development and analysis across digital product initiatives.",
+    points: [
+      "Digital product development",
+      "User research",
+      "System architecture",
+      "PRD preparation",
+      "Business stakeholder alignment",
+    ],
+    keywords: "gading pradipta utama business development analyst prd system architecture user research",
   },
 ];

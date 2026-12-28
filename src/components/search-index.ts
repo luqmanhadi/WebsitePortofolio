@@ -1,5 +1,9 @@
 import { expertiseAreas } from "@/content/expertise";
-import { experience } from "@/content/experience";
+import {
+  additionalExperience,
+  experience,
+} from "@/content/experience";
+import { certificates, education, leadership } from "@/content/credentials";
 import { notes } from "@/content/notes";
 import { site } from "@/content/site";
 import { workItems } from "@/content/work";
@@ -8,8 +12,10 @@ export type SearchType =
   | "Section"
   | "Expertise"
   | "Experience"
+  | "Engagement"
   | "Product"
   | "Project"
+  | "Credential"
   | "Note"
   | "Action";
 
@@ -28,6 +34,8 @@ const TYPE_ORDER: SearchType[] = [
   "Project",
   "Expertise",
   "Experience",
+  "Engagement",
+  "Credential",
   "Note",
   "Action",
 ];
@@ -53,9 +61,17 @@ export function buildSearchIndex(): SearchItem[] {
     {
       type: "Section",
       title: "Experience",
-      subtitle: "Roles and engagements",
-      keywords: "experience timeline career work history",
+      subtitle: "Professional roles",
+      keywords: "experience timeline career employment work history",
       href: "/#experience",
+    },
+    {
+      type: "Section",
+      title: "Additional experience",
+      subtitle: "Freelance & project-based engagements",
+      keywords:
+        "freelance project-based engagement side additional lincah melangkah olute amplop duit gunung elang gading pradipta",
+      href: "/#additional-experience",
     },
     {
       type: "Section",
@@ -67,9 +83,16 @@ export function buildSearchIndex(): SearchItem[] {
     {
       type: "Section",
       title: "AI & Technology",
-      subtitle: "AI exposure, systems, integration",
-      keywords: "ai technology systems integration tools",
+      subtitle: "AI workflows, systems, integration",
+      keywords: "ai technology systems integration tools agentic",
       href: "/#ai-technology",
+    },
+    {
+      type: "Section",
+      title: "Certificates & education",
+      subtitle: "Credentials and leadership",
+      keywords: "certificate certification education degree leadership telkom itb",
+      href: "/#credentials",
     },
     {
       type: "Section",
@@ -101,11 +124,32 @@ export function buildSearchIndex(): SearchItem[] {
     items.push({
       type: "Experience",
       title: `${entry.role} — ${entry.org}`,
-      subtitle: entry.summary,
-      keywords: [entry.role, entry.org, entry.kind, ...entry.tags]
+      subtitle: `${entry.period} · ${entry.summary}`,
+      keywords: [entry.role, entry.org, entry.period, ...entry.tags]
         .join(" ")
         .toLowerCase(),
       href: "/#experience",
+    });
+  }
+
+  for (const engagement of additionalExperience) {
+    items.push({
+      type: "Engagement",
+      title: `${engagement.org} — ${engagement.role}`,
+      subtitle: `${engagement.type} · ${engagement.period}`,
+      keywords: [
+        engagement.org,
+        engagement.role,
+        engagement.type,
+        engagement.period,
+        engagement.summary,
+        ...(engagement.points ?? []),
+        ...(engagement.products?.flatMap((p) => [p.name, p.descriptor, ...p.points]) ?? []),
+        engagement.keywords,
+      ]
+        .join(" ")
+        .toLowerCase(),
+      href: "/#additional-experience",
     });
   }
 
@@ -114,10 +158,40 @@ export function buildSearchIndex(): SearchItem[] {
       type: item.kind === "product" ? "Product" : "Project",
       title: item.title,
       subtitle: item.summary,
-      keywords: [item.title, item.summary, item.role, ...item.focus]
+      keywords: [item.title, item.summary, item.role, item.context, ...item.focus]
         .join(" ")
         .toLowerCase(),
       href: `/work/${item.slug}`,
+    });
+  }
+
+  for (const certificate of certificates) {
+    items.push({
+      type: "Credential",
+      title: certificate.title,
+      subtitle: `Certificate${certificate.issuer ? ` · ${certificate.issuer}` : ""}${certificate.year ? ` · ${certificate.year}` : ""}`,
+      keywords: `certificate certification ${certificate.title} ${certificate.issuer ?? ""} ${certificate.year ?? ""}`.toLowerCase(),
+      href: "/#credentials",
+    });
+  }
+
+  for (const entry of education) {
+    items.push({
+      type: "Credential",
+      title: entry.degree,
+      subtitle: `${entry.institution}${entry.period ? ` · ${entry.period}` : ""}`,
+      keywords: `education degree ${entry.degree} ${entry.institution}`.toLowerCase(),
+      href: "/#credentials",
+    });
+  }
+
+  for (const entry of leadership) {
+    items.push({
+      type: "Credential",
+      title: entry.role,
+      subtitle: `${entry.org}${entry.period ? ` · ${entry.period}` : ""}`,
+      keywords: `leadership ${entry.role} ${entry.org}`.toLowerCase(),
+      href: "/#credentials",
     });
   }
 

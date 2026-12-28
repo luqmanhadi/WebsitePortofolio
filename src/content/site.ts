@@ -1,10 +1,5 @@
 // -----------------------------------------------------------------------------
-// Site-wide identity & contact points.
-//
-// NOTE: The referenced skill file `.opencode/skills/luqman-portfolio-builder/
-// SKILL.md` was not present in the repository when this site was built, so the
-// values below are limited to what was provided in the project brief.
-// Replace the TODO items with real data before going live.
+// Site-wide identity & contact points — sourced from Luqman_Hadi_Sudiana_CV_2026.pdf.
 // -----------------------------------------------------------------------------
 
 export const site = {
@@ -14,18 +9,16 @@ export const site = {
   role: "Product & Project Management",
   tagline: "Connecting business, technology, and execution.",
   intro:
-    "I turn business problems into well-scoped digital products — and keep delivery honest, from discovery to release.",
-  location: "Indonesia",
+    "Product and technology professional with 3–4 years across enterprise technology, banking, SaaS, and digital platforms — translating business needs into structured requirements and coordinated delivery.",
+  location: "Bandung, Indonesia",
   availability: "Open to new opportunities",
-  // TODO: Replace with the real public site URL (SKILL.md / hosting domain).
+  // TODO: Replace with the real public site URL (hosting domain).
   url: "https://luqmanhadi.example.com",
-  // TODO: Replace with the real email address.
-  email: "hello@example.com",
-  // TODO: Replace with the real LinkedIn profile URL.
-  linkedin: "https://www.linkedin.com/in/your-handle",
+  email: "luqmanhadi900@gmail.com",
+  linkedin: "https://www.linkedin.com/in/luqman-hadi-sudiana",
   avatar: "/images/hadi-avatar.png",
   cv: {
-    file: "/cv/Luqman-Hadi-Sudiana-CV.pdf",
+    file: "/cv/Luqman_Hadi_Sudiana_CV_2026.pdf",
     label: "Download CV",
   },
 } as const;
@@ -34,6 +27,7 @@ export const navSections = [
   { id: "about", label: "About" },
   { id: "expertise", label: "Expertise" },
   { id: "experience", label: "Experience" },
+  { id: "additional-experience", label: "Additional" },
   { id: "work", label: "Work" },
   { id: "ai-technology", label: "AI & Tech" },
   { id: "notes", label: "Notes" },

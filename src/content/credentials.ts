@@ -1,16 +1,10 @@
-// -----------------------------------------------------------------------------
-// Certificates & education.
-//
-// PLACEHOLDER — SKILL.md was not found in the repository, so no certificate or
-// education entries are asserted. The section renders an honest empty state
-// pointing to the CV. Populate the arrays below with real entries.
-// -----------------------------------------------------------------------------
+// Certificates, education & leadership — sourced from
+// Luqman_Hadi_Sudiana_CV_2026.pdf.
 
 export interface Certificate {
   title: string;
-  issuer: string;
+  issuer?: string;
   year?: string;
-  url?: string;
 }
 
 export interface Education {
@@ -20,6 +14,48 @@ export interface Education {
   note?: string;
 }
 
-export const certificates: Certificate[] = [];
+export interface Leadership {
+  role: string;
+  org: string;
+  period?: string;
+  note?: string;
+}
 
-export const education: Education[] = [];
+export const certificates: Certificate[] = [
+  {
+    title: "SQL Essentials for Business Analysts and Data Professionals",
+    year: "2024",
+  },
+  {
+    title: "Intensive Bootcamp UI/UX Design",
+    issuer: "MySkill",
+    year: "2023",
+  },
+  {
+    title: "Master Digital Product Designer: UX Research & UI Design",
+    year: "2022",
+  },
+];
+
+export const education: Education[] = [
+  {
+    degree: "B.Sc. in Software Engineering",
+    institution: "Telkom University",
+    period: "Sep 2019 – Jan 2024",
+    note: "GPA 3.16/4.00",
+  },
+  {
+    degree: "Co-Creation on Research of Entrepreneurship (Non-degree)",
+    institution: "Institut Teknologi Bandung",
+    period: "Sep – Dec 2023",
+  },
+];
+
+export const leadership: Leadership[] = [
+  {
+    role: "Chairman, Software Engineering Student Association",
+    org: "Telkom University",
+    period: "Dec 2021 – Dec 2022",
+    note: "Coordinated activities involving 48+ committee members and a student community of 450+.",
+  },
+];
