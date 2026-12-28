@@ -20,7 +20,7 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" className="py-20 md:py-28">
+    <section id="contact" className="py-14 md:py-20">
       <div className="container-x">
         <Reveal>
           <div className="relative overflow-hidden rounded-3xl border border-line bg-elev">

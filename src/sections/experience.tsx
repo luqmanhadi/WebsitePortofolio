@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 
 export function Experience() {
   return (
-    <section id="experience" className="py-20 md:py-28">
+    <section id="experience" className="py-14 md:py-20">
       <div className="container-x">
         <SectionHeading
           eyebrow="Experience"
@@ -19,7 +19,7 @@ export function Experience() {
             aria-hidden
             className="absolute left-[13px] top-2 bottom-2 w-px bg-gradient-to-b from-accent/60 via-line to-transparent"
           />
-          <ol className="space-y-8">
+          <ol className="space-y-6">
             {experience.map((entry, index) => (
               <li key={`${entry.role}-${index}`} className="relative pl-12">
                 <span

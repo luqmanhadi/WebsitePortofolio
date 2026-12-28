@@ -12,7 +12,7 @@ const principles = [
 
 export function About() {
   return (
-    <section id="about" className="py-20 md:py-28">
+    <section id="about" className="py-14 md:py-20">
       <div className="container-x">
         <SectionHeading
           eyebrow="About"

@@ -15,7 +15,7 @@ export function SectionHeading({
   className,
 }: SectionHeadingProps) {
   return (
-    <Reveal className={cn("mb-10 max-w-2xl md:mb-14", className)}>
+    <Reveal className={cn("mb-8 max-w-2xl md:mb-10", className)}>
       <p className="eyebrow mb-3">{eyebrow}</p>
       <h2 className="font-display text-3xl font-semibold tracking-tight text-fg md:text-4xl">
         {title}

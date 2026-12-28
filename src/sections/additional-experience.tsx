@@ -154,7 +154,7 @@ function EngagementCard({
 
 export function AdditionalExperience() {
   return (
-    <section id="additional-experience" className="py-20 md:py-28">
+    <section id="additional-experience" className="py-14 md:py-20">
       <div className="container-x">
         <SectionHeading
           eyebrow="Additional experience"

@@ -13,7 +13,7 @@ export function Expertise() {
   const active = expertiseAreas.find((area) => area.id === activeId) ?? expertiseAreas[0];
 
   return (
-    <section id="expertise" className="py-20 md:py-28">
+    <section id="expertise" className="py-14 md:py-20">
       <div className="container-x">
         <SectionHeading
           eyebrow="Expertise"
