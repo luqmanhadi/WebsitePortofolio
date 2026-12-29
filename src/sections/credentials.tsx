@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/section-heading";
 
 export function Credentials() {
   return (
-    <section id="credentials" className="py-14 md:py-20">
+    <section id="credentials" className="py-10 md:py-14">
       <div className="container-x">
         <SectionHeading
           eyebrow="Credentials"

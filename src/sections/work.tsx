@@ -27,7 +27,7 @@ export function Work() {
   const visible = workItems.filter((item) => filter === "all" || item.kind === filter);
 
   return (
-    <section id="work" className="py-14 md:py-20">
+    <section id="work" className="py-10 md:py-14">
       <div className="container-x">
         <SectionHeading
           eyebrow="Selected work"

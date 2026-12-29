@@ -11,7 +11,7 @@ const includes = [
 
 export function ResumeCta() {
   return (
-    <section id="resume" className="py-14 md:py-20">
+    <section id="resume" className="py-10 md:py-14">
       <div className="container-x">
         <Reveal>
           <div className="relative overflow-hidden rounded-3xl border border-line bg-elev p-8 md:p-12">

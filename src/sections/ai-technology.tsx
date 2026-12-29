@@ -34,7 +34,7 @@ function PracticeList({
 
 export function AiTechnology() {
   return (
-    <section id="ai-technology" className="py-14 md:py-20">
+    <section id="ai-technology" className="py-10 md:py-14">
       <div className="container-x">
         <SectionHeading
           eyebrow="AI & Technology"

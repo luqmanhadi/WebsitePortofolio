@@ -12,7 +12,7 @@ const focusChips = [
 
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden pt-28 pb-16 md:pt-36 md:pb-20">
+    <section id="top" className="relative overflow-hidden pt-24 pb-12 md:pt-32 md:pb-16">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,var(--line)_1px,transparent_1px),linear-gradient(to_bottom,var(--line)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(48rem_30rem_at_60%_20%,black,transparent)] opacity-60"
