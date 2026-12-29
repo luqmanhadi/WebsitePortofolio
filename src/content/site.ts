@@ -15,6 +15,7 @@ export const site = {
   url: "https://website-portofolio-hadi.vercel.app",
   email: "luqmanhadi900@gmail.com",
   linkedin: "https://www.linkedin.com/in/luqman-hadi-sudiana",
+  whatsapp: "https://wa.me/6281395195668",
   avatar: "/images/hadi-avatar.png",
   cv: {
     file: "/cv/Luqman_Hadi_Sudiana_CV_2026_final_v2.pdf",
@@ -35,3 +36,9 @@ export const navSections = [
 ] as const;
 
 export type SectionId = (typeof navSections)[number]["id"];
+
+/** WhatsApp deep link with an optional pre-filled message. */
+export function waLink(message?: string): string {
+  if (!message) return site.whatsapp;
+  return `${site.whatsapp}?text=${encodeURIComponent(message)}`;
+}

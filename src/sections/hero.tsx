@@ -1,5 +1,5 @@
-import { ArrowRight, MapPin } from "lucide-react";
-import { site } from "@/content/site";
+import { ArrowRight, MapPin, MessageCircle } from "lucide-react";
+import { site, waLink } from "@/content/site";
 import { Avatar } from "@/components/avatar";
 import { Reveal } from "@/components/reveal";
 
@@ -50,6 +50,17 @@ export function Hero() {
               <a href="#work" className="btn btn-primary">
                 View selected work
                 <ArrowRight className="size-4" />
+              </a>
+              <a
+                href={waLink(
+                  "Hi Luqman, I came across your portfolio and would like to connect.",
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-ghost !text-[#1ebe5d]"
+              >
+                <MessageCircle className="size-4" />
+                WhatsApp
               </a>
               <a href={site.cv.file} download className="btn btn-ghost">
                 Download CV

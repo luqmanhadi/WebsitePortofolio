@@ -223,6 +223,14 @@ export function buildSearchIndex(): SearchItem[] {
     },
     {
       type: "Action",
+      title: "Chat on WhatsApp",
+      subtitle: "Fastest reply",
+      keywords: "whatsapp wa chat message contact hello quick",
+      href: site.whatsapp,
+      external: true,
+    },
+    {
+      type: "Action",
       title: "Email me",
       subtitle: site.email,
       keywords: "email mail contact hello",

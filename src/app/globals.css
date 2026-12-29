@@ -210,6 +210,14 @@ body::before {
     background-color: var(--soft);
   }
 
+  .btn-whatsapp {
+    background-color: #25d366;
+    color: #06281a;
+  }
+  .btn-whatsapp:hover {
+    filter: brightness(1.07);
+  }
+
   .eyebrow {
     font-family: var(--font-mono);
     font-size: 0.75rem;

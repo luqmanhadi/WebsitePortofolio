@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, Check, Copy, Download, Mail } from "lucide-react";
-import { site } from "@/content/site";
+import { ArrowUpRight, Check, Copy, Download, Mail, MessageCircle } from "lucide-react";
+import { site, waLink } from "@/content/site";
 import { Avatar } from "@/components/avatar";
 import { Reveal } from "@/components/reveal";
 
@@ -36,14 +36,25 @@ export function Contact() {
                 </h2>
                 <p className="mt-4 max-w-lg text-base leading-relaxed text-muted">
                   Product &amp; project work, delivery support, or a second opinion on
-                  scope — the fastest way to reach me is email. I&rsquo;m also active on
-                  LinkedIn.
+                  scope — the fastest way to reach me is WhatsApp. Email and
+                  LinkedIn work too.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3">
-                  <a href={`mailto:${site.email}`} className="btn btn-primary">
+                  <a
+                    href={waLink(
+                      "Hi Luqman, I came across your portfolio and would like to connect.",
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-whatsapp"
+                  >
+                    <MessageCircle className="size-4" />
+                    Chat on WhatsApp
+                  </a>
+                  <a href={`mailto:${site.email}`} className="btn btn-ghost">
                     <Mail className="size-4" />
-                    Say hello
+                    Email
                   </a>
                   <button
                     type="button"

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, Lock } from "lucide-react";
-import { site } from "@/content/site";
+import { ArrowLeft, ArrowUpRight, Lock, MessageCircle } from "lucide-react";
+import { waLink } from "@/content/site";
 import {
   getRelatedWork,
   getWorkBySlug,
@@ -145,9 +145,14 @@ export default async function WorkPage({
                 happy to walk through the work in a conversation.
               </p>
             </div>
-            <a href={`mailto:${site.email}`} className="btn btn-primary shrink-0">
-              Discuss this work
-              <ArrowUpRight className="size-4" />
+            <a
+              href={waLink(`Hi Luqman, I'd like to ask about ${item.title}.`)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-whatsapp shrink-0"
+            >
+              <MessageCircle className="size-4" />
+              Discuss on WhatsApp
             </a>
           </div>
         </Reveal>

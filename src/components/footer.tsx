@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArrowUpRight, Mail } from "lucide-react";
-import { navSections, site } from "@/content/site";
+import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import { navSections, site, waLink } from "@/content/site";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -32,6 +32,15 @@ export function Footer() {
         </nav>
 
         <div className="flex flex-col gap-2 text-sm">
+          <a
+            href={waLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 text-muted transition-colors hover:text-fg"
+          >
+            <MessageCircle className="size-4" />
+            WhatsApp
+          </a>
           <a
             href={`mailto:${site.email}`}
             className="flex items-center gap-2 text-muted transition-colors hover:text-fg"
