@@ -45,15 +45,33 @@ export const systemsPractices = [
 
 export const toolGroups = [
   {
-    label: "Methods & documents",
-    tools: ["Agile / Scrum", "SDLC", "PRD · BRD · TRD · ERD", "SIT / UAT / ORT"],
+    label: "Product & delivery",
+    tools: [
+      "Agile / Scrum",
+      "SDLC",
+      "Timeline & dependency tracking",
+      "Stakeholder & vendor coordination",
+    ],
   },
   {
-    label: "Technology",
-    tools: ["API integration coordination", "SQL fundamentals", "Figma", "UX research"],
+    label: "Analysis & documents",
+    tools: ["PRD · BRD · TRD · ERD", "System flows", "Process mapping", "UX research"],
   },
   {
-    label: "AI workflows",
-    tools: ["AI-assisted workflows", "Agentic AI concepts"],
+    label: "Technical",
+    tools: [
+      "API integration coordination",
+      "SIT / UAT / ORT",
+      "SQL fundamentals",
+      "Data-platform concepts",
+    ],
+  },
+  {
+    label: "AI & agentic",
+    tools: [
+      "AI-assisted workflows",
+      "Agentic AI assistance",
+      "Multi-step task orchestration",
+    ],
   },
 ];

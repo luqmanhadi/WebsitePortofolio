@@ -35,7 +35,7 @@ function EngagementCard({
   points?: string[];
   products?: Array<{ name: string; descriptor: string; points: string[] }>;
 }) {
-  const [open, setOpen] = useState(index === 0);
+  const [open, setOpen] = useState(Boolean(products?.length));
   const hasDetails = Boolean(points?.length) || Boolean(products?.length);
   const detailId = `engagement-details-${index}`;
 

@@ -64,7 +64,7 @@ export function AiTechnology() {
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-subtle">
               Day-to-day tools
             </p>
-            <div className="mt-5 grid gap-6 sm:grid-cols-3">
+            <div className="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {toolGroups.map((group) => (
                 <div key={group.label}>
                   <p className="text-sm font-semibold text-fg">{group.label}</p>

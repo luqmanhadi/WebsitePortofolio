@@ -6,20 +6,20 @@ export const site = {
   name: "Luqman Hadi Sudiana",
   shortName: "Luqman Hadi",
   initials: "LH",
-  role: "Product & Project Management",
+  role: "Product & Project Management · Business & System Analysis",
   tagline: "Connecting business, technology, and execution.",
   intro:
     "Product and technology professional with 3–4 years across enterprise technology, banking, SaaS, and digital platforms — translating business needs into structured requirements and coordinated delivery.",
   location: "Bandung, Indonesia",
   availability: "Open to new opportunities",
-  // TODO: Replace with the real public site URL (hosting domain).
-  url: "https://luqmanhadi.example.com",
+  url: "https://website-portofolio-hadi.vercel.app",
   email: "luqmanhadi900@gmail.com",
   linkedin: "https://www.linkedin.com/in/luqman-hadi-sudiana",
   avatar: "/images/hadi-avatar.png",
   cv: {
-    file: "/cv/Luqman_Hadi_Sudiana_CV_2026.pdf",
+    file: "/cv/Luqman_Hadi_Sudiana_CV_2026_final_v2.pdf",
     label: "Download CV",
+    pages: ["/cv/pages/cv-1.png", "/cv/pages/cv-2.png"],
   },
 } as const;
 

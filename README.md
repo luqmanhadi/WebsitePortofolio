@@ -36,7 +36,9 @@ Production build: `npm run build && npm start` · Lint: `npm run lint`
 | `src/components/` | Reusable UI: avatar, theme, header/footer, search palette |
 | `src/app/work/[slug]/` | Case study pages generated from `src/content/work.ts` |
 | `public/images/hadi-avatar.png` | Personal avatar (replaceable) |
-| `public/cv/Luqman_Hadi_Sudiana_CV_2026.pdf` | Downloadable CV |
+| `public/cv/Luqman_Hadi_Sudiana_CV_2026_final_v2.pdf` | Downloadable CV |
+| `public/cv/pages/` | CV preview images (rendered from the PDF) |
+| `scripts/export-cv-pages.sh` | Re-renders CV preview images — run after replacing the CV (requires `brew install poppler`) |
 
 The ⌘K search index (`src/components/search-index.ts`) is derived automatically
 from the content files above.
@@ -48,7 +50,11 @@ from the content files above.
   and Melangkah are presented as two products under one freelance company
   engagement.
 - Case studies describe scope and responsibilities only — no invented metrics
-  or outcomes. Confidential items (e.g. Data Mediation) are intentionally
-  high-level.
+  or outcomes (metrics shown are quoted from the CV, e.g. 10+ people
+  coordination, 40% documentation acceleration). Confidential items (e.g.
+  Data Mediation) are intentionally high-level.
+- The Resume section previews the CV as page images (works on mobile, where
+  inline PDF rendering is unreliable); the PDF itself opens full screen or
+  downloads.
 - TODO before going live: set the real site URL in `src/content/site.ts`
   (`url`) so metadata/sitemap generate correct absolute URLs.

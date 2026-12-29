@@ -101,6 +101,7 @@ export const workItems: WorkItem[] = [
     highlights: [
       "Product scope and business requirements management",
       "User research and UX validation",
+      "Documentation standards that accelerated development by 40%",
       "System-level ERD and information architecture",
       "Coordination across business, engineering, and design stakeholders",
       "Roadmaps and milestone-based delivery plans",
@@ -217,9 +218,10 @@ export const workItems: WorkItem[] = [
     focus: ["Workstream tracking", "Dependencies", "SIT/UAT"],
     overview: [
       "A data warehouse modernization project delivered for Telkomsel, spanning multiple coordinated workstreams on an enterprise data platform.",
-      "I coordinate the project side: workstream tracking, scope coordination, dependency follow-up, and stakeholder alignment — including SIT/UAT-related activities across the teams involved.",
+      "I coordinate the project side: managing 10+ people across multiple companies and vendors, tracking workstreams, scope, dependencies, and stakeholder alignment — including SIT/UAT-related activities across the teams involved.",
     ],
     highlights: [
+      "Managing 10+ people across multiple companies and vendors",
       "Workstream tracking across the modernization program",
       "Scope coordination and dependency follow-up",
       "Stakeholder alignment across teams",
@@ -275,10 +277,10 @@ export const workItems: WorkItem[] = [
     focus: ["Coordination", "Confidential scope"],
     overview: [
       "This project is intentionally kept at a high level in public materials due to confidentiality.",
-      "I support the project's coordination and delivery activities. Specific scope, architecture, and timeline details are available in a conversation under appropriate disclosure.",
+      "I support the project's coordination — tracking timelines, issues, and follow-ups across product and project workstreams. Specific scope, architecture, and timeline details are available in a conversation under appropriate disclosure.",
     ],
     highlights: [
-      "Project coordination and delivery support",
+      "Timeline, issue, and follow-up tracking across product and project workstreams",
       "Details shared on request under appropriate disclosure",
     ],
     confidential: true,

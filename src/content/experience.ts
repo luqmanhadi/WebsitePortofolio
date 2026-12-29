@@ -20,15 +20,15 @@ export const experience: ExperienceEntry[] = [
     period: "Mar 2026 – Present",
     current: true,
     summary:
-      "Coordinating product and project workstreams across license management, data mediation, and enterprise data-platform initiatives — tracking timelines, dependencies, issues, and stakeholder follow-ups.",
-    tags: ["License management", "Data platform", "SIT/UAT", "AI-assisted workflows"],
+      "Managing 10+ people across multiple companies and vendors on the Telkomsel Data Warehouse Modernization project, while coordinating product and project workstreams across license management, data mediation, and enterprise data-platform initiatives.",
+    tags: ["License management", "Data platform", "10+ people coordination", "SIT/UAT"],
   },
   {
     role: "Product Owner / Business Analyst",
     org: "Suteki Technology",
     period: "Sep–Nov 2025 (Freelance) · Jan–Mar 2026 (Full-time)",
     summary:
-      "Owned product scope, business requirements, user research, and UX validation for digital product initiatives — including a modular, SaaS-based Academic Information System delivered from concept through implementation.",
+      "Owned product scope, business requirements, user research, and UX validation for digital product initiatives — including a modular SaaS Academic Information System delivered from concept through implementation. Created documentation standards that accelerated development by 40% by improving product–development communication.",
     tags: ["Product ownership", "SaaS", "ERD & information architecture"],
   },
   {
@@ -77,6 +77,20 @@ export interface AdditionalEngagement {
 
 export const additionalExperience: AdditionalEngagement[] = [
   {
+    org: "OLUTE.CO",
+    role: "Business Analyst & Tech Strategy",
+    period: "Dec 2022 – Jun 2025",
+    type: "Additional Role",
+    summary:
+      "Helped shape the technical direction of the business through roadmap and architecture guidance.",
+    points: [
+      "Technical roadmap recommendations",
+      "System architecture direction",
+      "Business and engineering alignment",
+    ],
+    keywords: "olute tech strategy roadmap architecture business analyst",
+  },
+  {
     org: "Lincah.id & Melangkah",
     role: "Project Manager (Freelance)",
     period: "Sep 2024 – Mar 2025",
@@ -110,20 +124,6 @@ export const additionalExperience: AdditionalEngagement[] = [
       "lincah melangkah shipping logistics aggregator advertising meta business manager api freelance project manager",
   },
   {
-    org: "OLUTE.CO",
-    role: "Business Analyst & Tech Strategy",
-    period: "Dec 2022 – Jun 2025",
-    type: "Additional Role",
-    summary:
-      "Helped shape the technical direction of the business through roadmap and architecture guidance.",
-    points: [
-      "Technical roadmap recommendations",
-      "System architecture direction",
-      "Business and engineering alignment",
-    ],
-    keywords: "olute tech strategy roadmap architecture business analyst",
-  },
-  {
     org: "Amplop Duit",
     role: "Product Development (Project-based)",
     period: "Dec 2022 – Jan 2024",
@@ -137,20 +137,6 @@ export const additionalExperience: AdditionalEngagement[] = [
       "Gamification initiatives",
     ],
     keywords: "amplop duit product development design system ux research usability gamification",
-  },
-  {
-    org: "PT Gunung Elang Indah",
-    role: "Project Manager (Project-based)",
-    period: "Jan 2022 – Jan 2023",
-    type: "Project-based",
-    summary:
-      "Managed software project delivery with structured planning and risk awareness.",
-    points: [
-      "SDLC and Agile project management",
-      "Project planning and resource coordination",
-      "Timeline tracking and risk analysis",
-    ],
-    keywords: "gunung elang indah sdlc agile project planning resource coordination risk analysis",
   },
   {
     org: "PT Gading Pradipta Utama",
@@ -167,5 +153,19 @@ export const additionalExperience: AdditionalEngagement[] = [
       "Business stakeholder alignment",
     ],
     keywords: "gading pradipta utama business development analyst prd system architecture user research",
+  },
+  {
+    org: "PT Gunung Elang Indah",
+    role: "Project Manager (Project-based)",
+    period: "Jan 2022 – Jan 2023",
+    type: "Project-based",
+    summary:
+      "Managed software project delivery with structured planning and risk awareness.",
+    points: [
+      "SDLC and Agile project management",
+      "Project planning and resource coordination",
+      "Timeline tracking and risk analysis",
+    ],
+    keywords: "gunung elang indah sdlc agile project planning resource coordination risk analysis",
   },
 ];

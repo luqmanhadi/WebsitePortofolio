@@ -208,6 +208,13 @@ export function buildSearchIndex(): SearchItem[] {
   items.push(
     {
       type: "Action",
+      title: "Preview CV",
+      subtitle: "Read the résumé on the page",
+      keywords: "cv resume preview view read pdf curriculum vitae",
+      href: "/#resume",
+    },
+    {
+      type: "Action",
       title: "Download CV",
       subtitle: "PDF résumé",
       keywords: "cv resume download pdf curriculum vitae",
